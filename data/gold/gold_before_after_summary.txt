@@ -1,0 +1,16 @@
+========================================================================================================
+                  CONTROLLED GOLD SUITE - BEFORE vs AFTER
+========================================================================================================
+Scenario                 OPA Before  OPA After  Checkov B/A   Trivy B/A   Result      
+--------------------------------------------------------------------------------------------------------
+EBS Encryption           1           0          2/1           2/1         REMEDIATED  
+Public SSH               1           0          4/3           3/2         REMEDIATED  
+IAM Wildcard             1           0          9/0           0/0         REMEDIATED  
+S3 Public Access         4           0          11/6          7/3         REMEDIATED  
+CloudTrail Validation    1           0          4/3           3/2         REMEDIATED  
+S3 Versioning            1           0          7/6           8/7         REMEDIATED  
+========================================================================================================
+Targeted remediation success: 6/6 scenarios
+========================================================================================================
+Note: Checkov/Trivy may retain unrelated best-practice findings
+even when the deliberately injected target vulnerability is removed.

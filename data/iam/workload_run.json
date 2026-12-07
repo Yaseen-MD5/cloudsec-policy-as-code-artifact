@@ -1,0 +1,23 @@
+{
+  "role_arn": "arn:aws:iam::ACCOUNT_REDACTED:role/cloudsec-experiment-role",
+  "session_name": "cloudsec-research-session",
+  "region": "us-east-1",
+  "start_time": "2026-10-02T10:33:41.582297+00:00",
+  "end_time": "2026-10-02T10:33:49.193191+00:00",
+  "ground_truth_required_actions": [
+    "ec2:DescribeRegions",
+    "ec2:DescribeInstances",
+    "iam:ListRoles",
+    "iam:GetAccountSummary",
+    "cloudwatch:DescribeAlarms",
+    "sts:GetCallerIdentity"
+  ],
+  "successfully_executed_actions": [
+    "ec2:DescribeRegions",
+    "ec2:DescribeInstances",
+    "iam:ListRoles",
+    "iam:GetAccountSummary",
+    "cloudwatch:DescribeAlarms",
+    "sts:GetCallerIdentity"
+  ]
+}

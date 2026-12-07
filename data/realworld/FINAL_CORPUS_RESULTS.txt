@@ -1,0 +1,37 @@
+REAL-WORLD TERRAFORM CORPUS - FINAL RESULTS
+
+Published dataset rows              : 401
+Unique repositories attempted       : 394
+Duplicate row excess                : 7
+
+Successful both-tool scans          : 360
+Total excluded/failed               : 34
+Both-tool completion rate           : 91.37%
+
+Failure / exclusion breakdown
+Clone/repository failure            : 23
+No Terraform files                  : 8
+Scanner failure                     : 3
+Other/metadata failure              : 0
+
+Terraform files
+Total                               : 37565
+Median per repository               : 23.0
+Mean per repository                 : 104.3
+Min / Max                           : 1 / 5413
+
+Checkov
+Total findings                      : 60375
+Median findings/repository          : 52.5
+Mean findings/repository            : 167.7
+Repositories with >=1 finding       : 358
+Median runtime                      : 6.18 s
+Mean runtime                        : 12.33 s
+
+Trivy
+Total findings                      : 37212
+Median findings/repository          : 29.0
+Mean findings/repository            : 103.4
+Repositories with >=1 finding       : 347
+Median runtime                      : 1.63 s
+Mean runtime                        : 15.96 s

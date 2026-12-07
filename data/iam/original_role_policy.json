@@ -1,0 +1,35 @@
+{
+    "RoleName": "cloudsec-experiment-role",
+    "PolicyName": "cloudsec-explicit-readonly-policy",
+    "PolicyDocument": {
+        "Version": "2012-10-17",
+        "Statement": [
+            {
+                "Action": [
+                    "ec2:DescribeInstances",
+                    "ec2:DescribeRegions",
+                    "ec2:DescribeSecurityGroups",
+                    "ec2:DescribeVpcs",
+                    "ec2:DescribeSubnets",
+                    "ec2:DescribeVolumes",
+                    "ec2:DescribeImages",
+                    "ec2:DescribeAvailabilityZones",
+                    "iam:ListRoles",
+                    "iam:ListUsers",
+                    "iam:ListPolicies",
+                    "iam:GetAccountSummary",
+                    "iam:GetRole",
+                    "iam:GetUser",
+                    "cloudwatch:ListMetrics",
+                    "cloudwatch:DescribeAlarms",
+                    "cloudwatch:GetMetricData",
+                    "cloudwatch:GetMetricStatistics",
+                    "cloudwatch:ListDashboards",
+                    "sts:GetCallerIdentity"
+                ],
+                "Effect": "Allow",
+                "Resource": "*"
+            }
+        ]
+    }
+}

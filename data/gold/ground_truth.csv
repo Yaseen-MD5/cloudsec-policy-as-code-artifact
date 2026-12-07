@@ -1,0 +1,7 @@
+scenario,category,known_vulnerable,remediation
+01_ebs_encryption,EBS encryption,yes,Set encrypted=true
+02_public_ssh,Public SSH exposure,yes,Restrict SSH CIDR to controlled /32
+03_iam_wildcard,IAM wildcard privileges,yes,Replace wildcard Action with explicit read-only actions
+04_s3_public_access,S3 public-access controls,yes,Enable all four public access block settings
+05_cloudtrail_validation,CloudTrail log validation,yes,Set enable_log_file_validation=true
+06_s3_versioning,S3 versioning,yes,Set versioning status to Enabled

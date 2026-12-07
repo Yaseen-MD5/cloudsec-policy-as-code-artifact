@@ -1,0 +1,4 @@
+asset,original_capture,original_width_px,original_height_px,crop_left_px,crop_top_px,crop_right_px,crop_bottom_px,additional_latex_crop,description
+figures/iam_final_screenshot.png,image(20261002-110720).png,604,454,0,0,604,454,none,Final actual experiment summary
+figures/access_analyzer_screenshot.png,image(20261002-105541).png,1842,855,244,188,1835,467,right 841bp trimmed from saved crop,Access Analyzer generated policy review with account header excluded
+figures/cloudtrail_screenshot.png,image(20261002-104145).png,1431,786,0,594,1230,755,none,Selected six CloudTrail event mappings with surrounding account information excluded

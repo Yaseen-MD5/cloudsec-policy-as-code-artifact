@@ -1,0 +1,10 @@
+scenario,remediation,changed
+01_ebs_encryption,Enable EBS encryption,yes
+02_public_ssh,Restrict first public CIDR occurrence,yes
+03_iam_wildcard,Replace wildcard action,yes
+04_s3_public_access,Block public ACLs,yes
+04_s3_public_access,Block public policies,yes
+04_s3_public_access,Ignore public ACLs,yes
+04_s3_public_access,Restrict public buckets,yes
+05_cloudtrail_validation,Enable log file validation,yes
+06_s3_versioning,Enable S3 versioning,yes

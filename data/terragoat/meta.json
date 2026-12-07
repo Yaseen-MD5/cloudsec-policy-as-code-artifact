@@ -1,0 +1,35 @@
+{
+  "label": "aws",
+  "target": "/home/researcher/CloudSec-Research/cloudsec_practical_pack/datasets/terragoat/terraform/aws",
+  "tools": {
+    "checkov": {
+      "command": [
+        "checkov",
+        "-d",
+        "/home/researcher/CloudSec-Research/cloudsec_practical_pack/datasets/terragoat/terraform/aws",
+        "--framework",
+        "terraform",
+        "-o",
+        "json",
+        "--compact"
+      ],
+      "returncode": 1,
+      "seconds": 18.5329,
+      "stderr": ""
+    },
+    "trivy": {
+      "command": [
+        "trivy",
+        "config",
+        "-f",
+        "json",
+        "-o",
+        "/home/researcher/CloudSec-Research/cloudsec_practical_pack/results/terragoat/trivy.json",
+        "/home/researcher/CloudSec-Research/cloudsec_practical_pack/datasets/terragoat/terraform/aws"
+      ],
+      "returncode": 0,
+      "seconds": 9.2663,
+      "stderr": "2026-09-27T16:23:41+03:00\tINFO\t[misconfig] Misconfiguration scanning is enabled\n2026-09-27T16:23:41+03:00\tINFO\t[checks-client] Need to update the checks bundle\n2026-09-27T16:23:41+03:00\tINFO\t[checks-client] Downloading the checks bundle...\n63.26 KiB / 234.65 KiB [---------->_____________________________] 26.96% ? p/s ?207.26 KiB / 234.65 KiB [---------------------------------->____] 88.33% ? p/s ?234.65 KiB / 234.65 KiB [-------------------------] 100.00% 793.91 KiB p/s 500ms2026-09-27T16:23:50+03:00\tINFO\t[terraform scanner] Scanning root module\tfile_path=\".\"\n2026-09-27T16:23:50+03:00\tINFO\tDetected config files\tnum=14\n"
+    }
+  }
+}

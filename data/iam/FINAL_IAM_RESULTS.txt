@@ -1,0 +1,25 @@
+==========================================================================
+          AWS IAM LEAST-PRIVILEGE EXPERIMENT - FINAL RESULTS
+==========================================================================
+Original role permissions        : 20
+Recommended permissions          : 6
+Permissions removed              : 14
+Privilege reduction              : 70.0%
+
+Proposed framework
+  TP / FP / FN                   : 6 / 0 / 0
+  Precision                      : 1.00
+  Recall                         : 1.00
+  F1                             : 1.00
+
+AWS IAM Access Analyzer baseline
+  TP / FP / FN                   : 6 / 0 / 0
+  Precision                      : 1.00
+  Recall                         : 1.00
+  F1                             : 1.00
+
+Post-remediation validation
+  Required actions preserved     : 6/6
+  Negative controls enforced     : 1/1
+  Overall functional validation  : PASS
+==========================================================================

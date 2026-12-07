@@ -1,0 +1,50 @@
+{
+  "tp": 6,
+  "fp": 0,
+  "fn": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "original_action_count": 20,
+  "recommended_action_count": 6,
+  "removed_action_count": 14,
+  "privilege_reduction_percent": 70.0,
+  "original_actions": [
+    "ec2:DescribeInstances",
+    "ec2:DescribeRegions",
+    "ec2:DescribeSecurityGroups",
+    "ec2:DescribeVpcs",
+    "ec2:DescribeSubnets",
+    "ec2:DescribeVolumes",
+    "ec2:DescribeImages",
+    "ec2:DescribeAvailabilityZones",
+    "iam:ListRoles",
+    "iam:ListUsers",
+    "iam:ListPolicies",
+    "iam:GetAccountSummary",
+    "iam:GetRole",
+    "iam:GetUser",
+    "cloudwatch:ListMetrics",
+    "cloudwatch:DescribeAlarms",
+    "cloudwatch:GetMetricData",
+    "cloudwatch:GetMetricStatistics",
+    "cloudwatch:ListDashboards",
+    "sts:GetCallerIdentity"
+  ],
+  "observed_recommended_actions": [
+    "cloudwatch:DescribeAlarms",
+    "ec2:DescribeInstances",
+    "ec2:DescribeRegions",
+    "iam:GetAccountSummary",
+    "iam:ListRoles",
+    "sts:GetCallerIdentity"
+  ],
+  "ground_truth_actions": [
+    "ec2:DescribeRegions",
+    "ec2:DescribeInstances",
+    "iam:ListRoles",
+    "iam:GetAccountSummary",
+    "cloudwatch:DescribeAlarms",
+    "sts:GetCallerIdentity"
+  ]
+}

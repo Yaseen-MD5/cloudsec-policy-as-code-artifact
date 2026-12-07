@@ -1,0 +1,56 @@
+[
+  {
+    "eventTime": "2026-10-02T10:33:43Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "DescribeInstances",
+    "mappedIamAction": "ec2:DescribeInstances",
+    "awsRegion": "us-east-1",
+    "readOnly": true,
+    "userArn": "arn:aws:sts::ACCOUNT_REDACTED:assumed-role/cloudsec-experiment-role/cloudsec-research-session"
+  },
+  {
+    "eventTime": "2026-10-02T10:33:43Z",
+    "eventSource": "ec2.amazonaws.com",
+    "eventName": "DescribeRegions",
+    "mappedIamAction": "ec2:DescribeRegions",
+    "awsRegion": "us-east-1",
+    "readOnly": true,
+    "userArn": "arn:aws:sts::ACCOUNT_REDACTED:assumed-role/cloudsec-experiment-role/cloudsec-research-session"
+  },
+  {
+    "eventTime": "2026-10-02T10:33:45Z",
+    "eventSource": "iam.amazonaws.com",
+    "eventName": "GetAccountSummary",
+    "mappedIamAction": "iam:GetAccountSummary",
+    "awsRegion": "us-east-1",
+    "readOnly": true,
+    "userArn": "arn:aws:sts::ACCOUNT_REDACTED:assumed-role/cloudsec-experiment-role/cloudsec-research-session"
+  },
+  {
+    "eventTime": "2026-10-02T10:33:45Z",
+    "eventSource": "iam.amazonaws.com",
+    "eventName": "ListRoles",
+    "mappedIamAction": "iam:ListRoles",
+    "awsRegion": "us-east-1",
+    "readOnly": true,
+    "userArn": "arn:aws:sts::ACCOUNT_REDACTED:assumed-role/cloudsec-experiment-role/cloudsec-research-session"
+  },
+  {
+    "eventTime": "2026-10-02T10:33:47Z",
+    "eventSource": "monitoring.amazonaws.com",
+    "eventName": "DescribeAlarms",
+    "mappedIamAction": "cloudwatch:DescribeAlarms",
+    "awsRegion": "us-east-1",
+    "readOnly": true,
+    "userArn": "arn:aws:sts::ACCOUNT_REDACTED:assumed-role/cloudsec-experiment-role/cloudsec-research-session"
+  },
+  {
+    "eventTime": "2026-10-02T10:33:48Z",
+    "eventSource": "sts.amazonaws.com",
+    "eventName": "GetCallerIdentity",
+    "mappedIamAction": "sts:GetCallerIdentity",
+    "awsRegion": "us-east-1",
+    "readOnly": true,
+    "userArn": "arn:aws:sts::ACCOUNT_REDACTED:assumed-role/cloudsec-experiment-role/cloudsec-research-session"
+  }
+]

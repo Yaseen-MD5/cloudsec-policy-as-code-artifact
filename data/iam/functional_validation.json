@@ -1,0 +1,56 @@
+{
+  "time": "2026-10-02T11:03:36.184960+00:00",
+  "role_arn": "arn:aws:iam::ACCOUNT_REDACTED:role/cloudsec-experiment-role",
+  "tests": [
+    {
+      "action": "ec2:DescribeRegions",
+      "expected": "allow",
+      "observed": "allow",
+      "pass": true,
+      "error": null
+    },
+    {
+      "action": "ec2:DescribeInstances",
+      "expected": "allow",
+      "observed": "allow",
+      "pass": true,
+      "error": null
+    },
+    {
+      "action": "iam:ListRoles",
+      "expected": "allow",
+      "observed": "allow",
+      "pass": true,
+      "error": null
+    },
+    {
+      "action": "iam:GetAccountSummary",
+      "expected": "allow",
+      "observed": "allow",
+      "pass": true,
+      "error": null
+    },
+    {
+      "action": "cloudwatch:DescribeAlarms",
+      "expected": "allow",
+      "observed": "allow",
+      "pass": true,
+      "error": null
+    },
+    {
+      "action": "sts:GetCallerIdentity",
+      "expected": "allow",
+      "observed": "allow",
+      "pass": true,
+      "error": null
+    },
+    {
+      "action": "ec2:DescribeVpcs",
+      "expected": "deny",
+      "observed": "deny",
+      "pass": true,
+      "error": "UnauthorizedOperation"
+    }
+  ],
+  "all_expected_results_observed": true
+}

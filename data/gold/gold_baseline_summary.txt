@@ -1,0 +1,15 @@
+==========================================================================================
+                 CONTROLLED GOLD SUITE - BASELINE
+==========================================================================================
+Scenario                  TF Validate  TF Plan   OPA        Checkov  Trivy  
+------------------------------------------------------------------------------------------
+EBS Encryption            PASS         PASS      DETECTED   2        2      
+Public SSH                PASS         PASS      DETECTED   4        3      
+IAM Wildcard              PASS         PASS      DETECTED   9        0      
+S3 Public Access          PASS         PASS      DETECTED   11       7      
+CloudTrail Validation     PASS         PASS      DETECTED   4        3      
+S3 Versioning             PASS         PASS      DETECTED   7        8      
+==========================================================================================
+OPA = custom Policy-as-Code detection.
+Checkov/Trivy values are all findings in each controlled scenario,
+not necessarily only the deliberately injected target vulnerability.
